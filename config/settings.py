@@ -79,7 +79,7 @@ REST_FRAMEWORK = {
 # CORS
 # ---------------------------------------------------------------------------
 
-CORS_ALLOW_ALL_ORIGINS = DEBUG  # Allow all origins in dev mode
+CORS_ALLOW_ALL_ORIGINS = True  # Allow all origins in dev mode
 
 CORS_ALLOWED_ORIGINS = os.environ.get(
     'CORS_ALLOWED_ORIGINS',
